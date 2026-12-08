@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+Frontend/node_modules/
+Frontend/.next/
+Frontend/out/
